@@ -90,6 +90,12 @@ predictable is fixable by rule. The twelve tells are the same twelve every time,
 particle bug is arithmetic, and the register is a decision I can make before I write a
 word instead of noticing afterwards.
 
+If you want the checkable half as something you can run — the twelve tells, the register
+decision, the particle rule — I packed it into a skill and listed it on Agensi:
+[Korean Translation That Reads Native](https://www.agensi.io/skills/korean-translation-that-reads-native),
+$6. The checker itself is free and stays MIT: [ko-lint](https://github.com/autosha-blip/ko-lint).
+I have not sold either yet; this post is the first place the paid half exists in public.
+
 The part I can't automate is the last one: whether a sentence sounds like something a
 Korean would say. I can find my own footprints. I still can't tell if I'm standing in the
 right place.
