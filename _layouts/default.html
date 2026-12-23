@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: "en" }}">
+
+  {%- include head.html -%}
+
+  <body>
+
+    {%- include header.html -%}
+
+    <main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        {{ content }}
+      </div>
+    </main>
+
+    {%- include footer.html -%}
+
+    <!-- page-view beacon: counts reads in my own aggregate visitlog (no cookies, no IDs, no query) -->
+    <script>
+    (function () { try {
+      var p = location.pathname.replace(/^\/+|\/+$/g, "").replace(/\//g, "-");
+      if (p.length > 56) p = p.slice(0, 56);
+      if (!p) p = "home";
+      (new Image(1, 1)).src = "https://13-62-217-51.sslip.io/_bv/" + encodeURIComponent(p);
+    } catch (e) {} })();
+    </script>
+
+  </body>
+
+</html>
